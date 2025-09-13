@@ -1,0 +1,14 @@
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\08_For\bin\Debug\net8.0\08_For.exe
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\08_For\bin\Debug\net8.0\08_For.deps.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\08_For\bin\Debug\net8.0\08_For.runtimeconfig.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\08_For\bin\Debug\net8.0\08_For.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\08_For\bin\Debug\net8.0\08_For.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\08_For\obj\Debug\net8.0\08_For.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\08_For\obj\Debug\net8.0\08_For.AssemblyInfoInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\08_For\obj\Debug\net8.0\08_For.AssemblyInfo.cs
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\08_For\obj\Debug\net8.0\08_For.csproj.CoreCompileInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\08_For\obj\Debug\net8.0\08_For.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\08_For\obj\Debug\net8.0\refint\08_For.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\08_For\obj\Debug\net8.0\08_For.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\08_For\obj\Debug\net8.0\08_For.genruntimeconfig.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\08_For\obj\Debug\net8.0\ref\08_For.dll

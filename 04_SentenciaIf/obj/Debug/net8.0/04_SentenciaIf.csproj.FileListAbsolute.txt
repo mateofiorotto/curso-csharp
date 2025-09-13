@@ -1,0 +1,14 @@
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\SentenciaIf\bin\Debug\net8.0\04_SentenciaIf.exe
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\SentenciaIf\bin\Debug\net8.0\04_SentenciaIf.deps.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\SentenciaIf\bin\Debug\net8.0\04_SentenciaIf.runtimeconfig.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\SentenciaIf\bin\Debug\net8.0\04_SentenciaIf.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\SentenciaIf\bin\Debug\net8.0\04_SentenciaIf.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\SentenciaIf\obj\Debug\net8.0\04_SentenciaIf.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\SentenciaIf\obj\Debug\net8.0\04_SentenciaIf.AssemblyInfoInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\SentenciaIf\obj\Debug\net8.0\04_SentenciaIf.AssemblyInfo.cs
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\SentenciaIf\obj\Debug\net8.0\04_SentenciaIf.csproj.CoreCompileInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\SentenciaIf\obj\Debug\net8.0\04_SentenciaIf.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\SentenciaIf\obj\Debug\net8.0\refint\04_SentenciaIf.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\SentenciaIf\obj\Debug\net8.0\04_SentenciaIf.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\SentenciaIf\obj\Debug\net8.0\04_SentenciaIf.genruntimeconfig.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\SentenciaIf\obj\Debug\net8.0\ref\04_SentenciaIf.dll

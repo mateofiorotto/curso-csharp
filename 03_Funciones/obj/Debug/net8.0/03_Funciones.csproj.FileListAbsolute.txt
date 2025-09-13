@@ -1,0 +1,14 @@
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\Funciones\bin\Debug\net8.0\03_Funciones.exe
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\Funciones\bin\Debug\net8.0\03_Funciones.deps.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\Funciones\bin\Debug\net8.0\03_Funciones.runtimeconfig.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\Funciones\bin\Debug\net8.0\03_Funciones.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\Funciones\bin\Debug\net8.0\03_Funciones.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\Funciones\obj\Debug\net8.0\03_Funciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\Funciones\obj\Debug\net8.0\03_Funciones.AssemblyInfoInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\Funciones\obj\Debug\net8.0\03_Funciones.AssemblyInfo.cs
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\Funciones\obj\Debug\net8.0\03_Funciones.csproj.CoreCompileInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\Funciones\obj\Debug\net8.0\03_Funciones.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\Funciones\obj\Debug\net8.0\refint\03_Funciones.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\Funciones\obj\Debug\net8.0\03_Funciones.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\Funciones\obj\Debug\net8.0\03_Funciones.genruntimeconfig.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\Funciones\obj\Debug\net8.0\ref\03_Funciones.dll

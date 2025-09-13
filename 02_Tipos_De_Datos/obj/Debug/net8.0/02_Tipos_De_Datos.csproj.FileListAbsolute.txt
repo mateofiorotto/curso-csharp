@@ -1,0 +1,14 @@
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\02_Tipos_De_Datos\bin\Debug\net8.0\02_Tipos_De_Datos.exe
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\02_Tipos_De_Datos\bin\Debug\net8.0\02_Tipos_De_Datos.deps.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\02_Tipos_De_Datos\bin\Debug\net8.0\02_Tipos_De_Datos.runtimeconfig.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\02_Tipos_De_Datos\bin\Debug\net8.0\02_Tipos_De_Datos.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\02_Tipos_De_Datos\bin\Debug\net8.0\02_Tipos_De_Datos.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\02_Tipos_De_Datos\obj\Debug\net8.0\02_Tipos_De_Datos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\02_Tipos_De_Datos\obj\Debug\net8.0\02_Tipos_De_Datos.AssemblyInfoInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\02_Tipos_De_Datos\obj\Debug\net8.0\02_Tipos_De_Datos.AssemblyInfo.cs
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\02_Tipos_De_Datos\obj\Debug\net8.0\02_Tipos_De_Datos.csproj.CoreCompileInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\02_Tipos_De_Datos\obj\Debug\net8.0\02_Tipos_De_Datos.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\02_Tipos_De_Datos\obj\Debug\net8.0\refint\02_Tipos_De_Datos.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\02_Tipos_De_Datos\obj\Debug\net8.0\02_Tipos_De_Datos.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\02_Tipos_De_Datos\obj\Debug\net8.0\02_Tipos_De_Datos.genruntimeconfig.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\02_Tipos_De_Datos\obj\Debug\net8.0\ref\02_Tipos_De_Datos.dll

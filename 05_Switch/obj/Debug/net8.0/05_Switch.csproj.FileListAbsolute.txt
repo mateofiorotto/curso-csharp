@@ -1,0 +1,14 @@
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\05_Switch\bin\Debug\net8.0\05_Switch.exe
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\05_Switch\bin\Debug\net8.0\05_Switch.deps.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\05_Switch\bin\Debug\net8.0\05_Switch.runtimeconfig.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\05_Switch\bin\Debug\net8.0\05_Switch.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\05_Switch\bin\Debug\net8.0\05_Switch.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\05_Switch\obj\Debug\net8.0\05_Switch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\05_Switch\obj\Debug\net8.0\05_Switch.AssemblyInfoInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\05_Switch\obj\Debug\net8.0\05_Switch.AssemblyInfo.cs
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\05_Switch\obj\Debug\net8.0\05_Switch.csproj.CoreCompileInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\05_Switch\obj\Debug\net8.0\05_Switch.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\05_Switch\obj\Debug\net8.0\refint\05_Switch.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\05_Switch\obj\Debug\net8.0\05_Switch.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\05_Switch\obj\Debug\net8.0\05_Switch.genruntimeconfig.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\01_Variables\05_Switch\obj\Debug\net8.0\ref\05_Switch.dll
