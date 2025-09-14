@@ -1,0 +1,15 @@
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\11_Herencia\bin\Debug\net8.0\11_Herencia.exe
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\11_Herencia\bin\Debug\net8.0\11_Herencia.deps.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\11_Herencia\bin\Debug\net8.0\11_Herencia.runtimeconfig.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\11_Herencia\bin\Debug\net8.0\11_Herencia.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\11_Herencia\bin\Debug\net8.0\11_Herencia.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\11_Herencia\obj\Debug\net8.0\11_Herencia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\11_Herencia\obj\Debug\net8.0\11_Herencia.AssemblyInfoInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\11_Herencia\obj\Debug\net8.0\11_Herencia.AssemblyInfo.cs
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\11_Herencia\obj\Debug\net8.0\11_Herencia.csproj.CoreCompileInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\11_Herencia\obj\Debug\net8.0\11_Herencia.sourcelink.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\11_Herencia\obj\Debug\net8.0\11_Herencia.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\11_Herencia\obj\Debug\net8.0\refint\11_Herencia.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\11_Herencia\obj\Debug\net8.0\11_Herencia.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\11_Herencia\obj\Debug\net8.0\11_Herencia.genruntimeconfig.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\11_Herencia\obj\Debug\net8.0\ref\11_Herencia.dll

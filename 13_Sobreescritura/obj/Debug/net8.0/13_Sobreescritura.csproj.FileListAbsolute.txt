@@ -1,0 +1,15 @@
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\13_Sobreescritura\bin\Debug\net8.0\13_Sobreescritura.exe
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\13_Sobreescritura\bin\Debug\net8.0\13_Sobreescritura.deps.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\13_Sobreescritura\bin\Debug\net8.0\13_Sobreescritura.runtimeconfig.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\13_Sobreescritura\bin\Debug\net8.0\13_Sobreescritura.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\13_Sobreescritura\bin\Debug\net8.0\13_Sobreescritura.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\13_Sobreescritura\obj\Debug\net8.0\13_Sobreescritura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\13_Sobreescritura\obj\Debug\net8.0\13_Sobreescritura.AssemblyInfoInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\13_Sobreescritura\obj\Debug\net8.0\13_Sobreescritura.AssemblyInfo.cs
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\13_Sobreescritura\obj\Debug\net8.0\13_Sobreescritura.csproj.CoreCompileInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\13_Sobreescritura\obj\Debug\net8.0\13_Sobreescritura.sourcelink.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\13_Sobreescritura\obj\Debug\net8.0\13_Sobreescritura.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\13_Sobreescritura\obj\Debug\net8.0\refint\13_Sobreescritura.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\13_Sobreescritura\obj\Debug\net8.0\13_Sobreescritura.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\13_Sobreescritura\obj\Debug\net8.0\13_Sobreescritura.genruntimeconfig.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\13_Sobreescritura\obj\Debug\net8.0\ref\13_Sobreescritura.dll

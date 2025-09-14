@@ -1,0 +1,15 @@
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\12_Sobrecarga\bin\Debug\net8.0\12_Sobrecarga.exe
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\12_Sobrecarga\bin\Debug\net8.0\12_Sobrecarga.deps.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\12_Sobrecarga\bin\Debug\net8.0\12_Sobrecarga.runtimeconfig.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\12_Sobrecarga\bin\Debug\net8.0\12_Sobrecarga.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\12_Sobrecarga\bin\Debug\net8.0\12_Sobrecarga.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\12_Sobrecarga\obj\Debug\net8.0\12_Sobrecarga.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\12_Sobrecarga\obj\Debug\net8.0\12_Sobrecarga.AssemblyInfoInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\12_Sobrecarga\obj\Debug\net8.0\12_Sobrecarga.AssemblyInfo.cs
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\12_Sobrecarga\obj\Debug\net8.0\12_Sobrecarga.csproj.CoreCompileInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\12_Sobrecarga\obj\Debug\net8.0\12_Sobrecarga.sourcelink.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\12_Sobrecarga\obj\Debug\net8.0\12_Sobrecarga.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\12_Sobrecarga\obj\Debug\net8.0\refint\12_Sobrecarga.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\12_Sobrecarga\obj\Debug\net8.0\12_Sobrecarga.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\12_Sobrecarga\obj\Debug\net8.0\12_Sobrecarga.genruntimeconfig.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\12_Sobrecarga\obj\Debug\net8.0\ref\12_Sobrecarga.dll

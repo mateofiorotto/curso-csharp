@@ -1,0 +1,15 @@
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\16_Serializacion\bin\Debug\net8.0\16_Serializacion.exe
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\16_Serializacion\bin\Debug\net8.0\16_Serializacion.deps.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\16_Serializacion\bin\Debug\net8.0\16_Serializacion.runtimeconfig.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\16_Serializacion\bin\Debug\net8.0\16_Serializacion.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\16_Serializacion\bin\Debug\net8.0\16_Serializacion.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\16_Serializacion\obj\Debug\net8.0\16_Serializacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\16_Serializacion\obj\Debug\net8.0\16_Serializacion.AssemblyInfoInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\16_Serializacion\obj\Debug\net8.0\16_Serializacion.AssemblyInfo.cs
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\16_Serializacion\obj\Debug\net8.0\16_Serializacion.csproj.CoreCompileInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\16_Serializacion\obj\Debug\net8.0\16_Serializacion.sourcelink.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\16_Serializacion\obj\Debug\net8.0\16_Serializacion.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\16_Serializacion\obj\Debug\net8.0\refint\16_Serializacion.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\16_Serializacion\obj\Debug\net8.0\16_Serializacion.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\16_Serializacion\obj\Debug\net8.0\16_Serializacion.genruntimeconfig.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\16_Serializacion\obj\Debug\net8.0\ref\16_Serializacion.dll

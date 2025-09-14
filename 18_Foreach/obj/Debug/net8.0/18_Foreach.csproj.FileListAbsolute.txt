@@ -1,0 +1,15 @@
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\18_Foreach\bin\Debug\net8.0\18_Foreach.exe
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\18_Foreach\bin\Debug\net8.0\18_Foreach.deps.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\18_Foreach\bin\Debug\net8.0\18_Foreach.runtimeconfig.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\18_Foreach\bin\Debug\net8.0\18_Foreach.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\18_Foreach\bin\Debug\net8.0\18_Foreach.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\18_Foreach\obj\Debug\net8.0\18_Foreach.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\18_Foreach\obj\Debug\net8.0\18_Foreach.AssemblyInfoInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\18_Foreach\obj\Debug\net8.0\18_Foreach.AssemblyInfo.cs
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\18_Foreach\obj\Debug\net8.0\18_Foreach.csproj.CoreCompileInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\18_Foreach\obj\Debug\net8.0\18_Foreach.sourcelink.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\18_Foreach\obj\Debug\net8.0\18_Foreach.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\18_Foreach\obj\Debug\net8.0\refint\18_Foreach.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\18_Foreach\obj\Debug\net8.0\18_Foreach.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\18_Foreach\obj\Debug\net8.0\18_Foreach.genruntimeconfig.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\18_Foreach\obj\Debug\net8.0\ref\18_Foreach.dll

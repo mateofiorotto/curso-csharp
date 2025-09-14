@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Mateo\\Desktop\\Progra\\2025\\csharp_introduccion\\csharp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8135C4BA-FB2C-46D1-AACE-EE53FBBEC707}|08_For\\08_For.csproj|c:\\users\\mateo\\desktop\\progra\\2025\\csharp_introduccion\\csharp\\08_for\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8135C4BA-FB2C-46D1-AACE-EE53FBBEC707}|08_For\\08_For.csproj|solutionrelative:08_for\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2842EC53-5462-429E-9568-A06374790409}|18_Foreach\\18_Foreach.csproj|c:\\users\\mateo\\desktop\\progra\\2025\\csharp_introduccion\\csharp\\18_foreach\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2842EC53-5462-429E-9568-A06374790409}|18_Foreach\\18_Foreach.csproj|solutionrelative:18_foreach\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EC30643A-70CB-4344-B0DC-8571FA2A0DBB}|07_While\\07_While.csproj|c:\\users\\mateo\\desktop\\progra\\2025\\csharp_introduccion\\csharp\\07_while\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EC30643A-70CB-4344-B0DC-8571FA2A0DBB}|07_While\\07_While.csproj|solutionrelative:07_while\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{34816386-5CED-4E84-8DBA-55F74863E3FA}|17_Listas\\17_Listas.csproj|c:\\users\\mateo\\desktop\\progra\\2025\\csharp_introduccion\\csharp\\17_listas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34816386-5CED-4E84-8DBA-55F74863E3FA}|17_Listas\\17_Listas.csproj|solutionrelative:17_listas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{507E46DC-B135-4269-87BA-2BB04D655262}|16_Serializacion\\16_Serializacion.csproj|c:\\users\\mateo\\desktop\\progra\\2025\\csharp_introduccion\\csharp\\16_serializacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{507E46DC-B135-4269-87BA-2BB04D655262}|16_Serializacion\\16_Serializacion.csproj|solutionrelative:16_serializacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,26 +28,39 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Mateo\\Desktop\\Progra\\2025\\csharp_introduccion\\csharp\\08_For\\Program.cs",
-              "RelativeDocumentMoniker": "08_For\\Program.cs",
-              "ToolTip": "C:\\Users\\Mateo\\Desktop\\Progra\\2025\\csharp_introduccion\\csharp\\08_For\\Program.cs",
-              "RelativeToolTip": "08_For\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABfAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Mateo\\Desktop\\Progra\\2025\\csharp_introduccion\\csharp\\18_Foreach\\Program.cs",
+              "RelativeDocumentMoniker": "18_Foreach\\Program.cs",
+              "ToolTip": "C:\\Users\\Mateo\\Desktop\\Progra\\2025\\csharp_introduccion\\csharp\\18_Foreach\\Program.cs*",
+              "RelativeToolTip": "18_Foreach\\Program.cs*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowBIAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-13T00:02:20.466Z",
+              "WhenOpened": "2025-09-14T18:40:56.967Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Mateo\\Desktop\\Progra\\2025\\csharp_introduccion\\csharp\\07_While\\Program.cs",
-              "RelativeDocumentMoniker": "07_While\\Program.cs",
-              "ToolTip": "C:\\Users\\Mateo\\Desktop\\Progra\\2025\\csharp_introduccion\\csharp\\07_While\\Program.cs",
-              "RelativeToolTip": "07_While\\Program.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAcwCAAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\Mateo\\Desktop\\Progra\\2025\\csharp_introduccion\\csharp\\17_Listas\\Program.cs",
+              "RelativeDocumentMoniker": "17_Listas\\Program.cs",
+              "ToolTip": "C:\\Users\\Mateo\\Desktop\\Progra\\2025\\csharp_introduccion\\csharp\\17_Listas\\Program.cs",
+              "RelativeToolTip": "17_Listas\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T23:51:11.627Z",
+              "WhenOpened": "2025-09-14T18:28:36.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mateo\\Desktop\\Progra\\2025\\csharp_introduccion\\csharp\\16_Serializacion\\Program.cs",
+              "RelativeDocumentMoniker": "16_Serializacion\\Program.cs",
+              "ToolTip": "C:\\Users\\Mateo\\Desktop\\Progra\\2025\\csharp_introduccion\\csharp\\16_Serializacion\\Program.cs",
+              "RelativeToolTip": "16_Serializacion\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T14:29:31.954Z",
               "EditorCaption": ""
             }
           ]

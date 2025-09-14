@@ -1,0 +1,15 @@
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\09_Clases_Objetos_POO\bin\Debug\net8.0\09_Clases_Objetos_POO.exe
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\09_Clases_Objetos_POO\bin\Debug\net8.0\09_Clases_Objetos_POO.deps.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\09_Clases_Objetos_POO\bin\Debug\net8.0\09_Clases_Objetos_POO.runtimeconfig.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\09_Clases_Objetos_POO\bin\Debug\net8.0\09_Clases_Objetos_POO.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\09_Clases_Objetos_POO\bin\Debug\net8.0\09_Clases_Objetos_POO.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\09_Clases_Objetos_POO\obj\Debug\net8.0\09_Clases_Objetos_POO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\09_Clases_Objetos_POO\obj\Debug\net8.0\09_Clases_Objetos_POO.AssemblyInfoInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\09_Clases_Objetos_POO\obj\Debug\net8.0\09_Clases_Objetos_POO.AssemblyInfo.cs
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\09_Clases_Objetos_POO\obj\Debug\net8.0\09_Clases_Objetos_POO.csproj.CoreCompileInputs.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\09_Clases_Objetos_POO\obj\Debug\net8.0\09_Clases_Objetos_POO.sourcelink.json
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\09_Clases_Objetos_POO\obj\Debug\net8.0\09_Clases_Objetos_POO.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\09_Clases_Objetos_POO\obj\Debug\net8.0\refint\09_Clases_Objetos_POO.dll
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\09_Clases_Objetos_POO\obj\Debug\net8.0\09_Clases_Objetos_POO.pdb
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\09_Clases_Objetos_POO\obj\Debug\net8.0\09_Clases_Objetos_POO.genruntimeconfig.cache
+C:\Users\Mateo\Desktop\Progra\2025\csharp_introduccion\csharp\09_Clases_Objetos_POO\obj\Debug\net8.0\ref\09_Clases_Objetos_POO.dll
